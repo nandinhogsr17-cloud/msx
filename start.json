@@ -1,10 +1,10 @@
 {
-    "name": "Meu Launcher MSX",
+    "name": "BoxTv",
     "version": "1.0.0",
     "parameter": "menu:{PREFIX}{SERVER}/msx/data/menu.json",
     "welcome": "start",
     "launcher": {
-        "icon": "apps",
-        "color": "#1e293b"
+        "icon": "live-tv",
+        "color": "#7b2ff7"
     }
 }
