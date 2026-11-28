@@ -1,4 +1,4 @@
-     {
+{
     "name": "BoxTv",
     "version": "1.2.0",
     "headline": "BoxTv",
@@ -252,48 +252,4 @@
             }
         }
     ]
-}          "icon": "refresh",
-                                            "label": "Recarregar launcher",
-                                            "action": "reload"
-                                        }]
-                                }
-                            }, {
-                                "type": "button",
-                                "layout": "0,5,3,1",
-                                "icon": "refresh",
-                                "label": "Recarregar",
-                                "action": "reload"
-                            }, {
-                                "type": "space",
-                                "layout": "3,5,9,1",
-                                "color": "transparent",
-                                "text": "{col:msx-white-soft}Para voltar ao launcher: Configurações → Páginas de boas-vindas.",
-                                "centration": "text"
-                            }]
-                    }]
-            }
-        }, {
-            "icon": "help-outline",
-            "label": "Ajuda",
-            "data": {
-                "type": "pages",
-                "headline": "Ajuda",
-                "pages": [{
-                        "items": [{
-                                "type": "default",
-                                "layout": "0,0,12,6",
-                                "color": "msx-glass",
-                                "headline": "Como usar o launcher",
-                                "text": [
-                                    "{ico:looks-one} Escolha um dos 4 serviços na tela Início e aperte OK.",
-                                    "{br}{ico:looks-two} Confirme a troca do parâmetro inicial quando o app pedir.",
-                                    "{br}{ico:looks-3} Se um serviço não abrir, aperte MENU no bloco e use “Abrir via HTTPS”.",
-                                    "{br}{ico:looks-4} Para voltar a este launcher: Configurações → Páginas de boas-vindas (ou refaça a configuração com o seu endereço).",
-                                    "{br}{br}{col:msx-white-soft}Os serviços são de terceiros; o launcher só aponta para eles."
-                                ],
-                                "action": "[]"
-                            }]
-                    }]
-            }
-        }]
 }
