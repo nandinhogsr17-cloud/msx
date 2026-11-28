@@ -1,0 +1,224 @@
+{
+    "name": "Meu Launcher MSX",
+    "version": "1.0.0",
+    "headline": "{ico:apps} Meu Launcher",
+    "style": "overlay-separator",
+    "menu": [{
+            "icon": "home",
+            "label": "Início",
+            "data": {
+                "type": "pages",
+                "headline": "Escolha um serviço",
+                "pages": [{
+                        "items": [{
+                                "type": "space",
+                                "layout": "0,0,12,1",
+                                "color": "msx-glass",
+                                "headline": "{col:msx-white}Bem-vindo!",
+                                "text": "Selecione um serviço e aperte OK. Aperte MENU em um bloco para mais opções.",
+                                "centration": "text"
+                            }, {
+                                "id": "appmax",
+                                "type": "default",
+                                "layout": "0,1,6,2",
+                                "focus": true,
+                                "color": "#7c3aed",
+                                "icon": "apps",
+                                "iconSize": "large",
+                                "badge": "MSX",
+                                "badgeColor": "msx-black-soft",
+                                "titleHeader": "{col:msx-white-soft}Serviço 1",
+                                "title": "AppMax",
+                                "titleFooter": "appmax.top",
+                                "action": "start",
+                                "data": {
+                                    "name": "AppMax",
+                                    "version": "1.0.0",
+                                    "parameter": "redirect:http://appmax.top/msx/start.json",
+                                    "welcome": "none"
+                                },
+                                "options": {
+                                    "headline": "AppMax",
+                                    "items": [{
+                                            "type": "control",
+                                            "layout": "0,0,8,1",
+                                            "icon": "lock",
+                                            "label": "Abrir via HTTPS",
+                                            "action": "start",
+                                            "data": {
+                                                "name": "AppMax",
+                                                "version": "1.0.0",
+                                                "parameter": "redirect:https://appmax.top/msx/start.json",
+                                                "welcome": "none"
+                                            }
+                                        }, {
+                                            "type": "control",
+                                            "layout": "0,1,8,1",
+                                            "icon": "refresh",
+                                            "label": "Recarregar launcher",
+                                            "action": "reload"
+                                        }]
+                                }
+                            }, {
+                                "id": "lum4",
+                                "type": "default",
+                                "layout": "6,1,6,2",
+                                "color": "#0284c7",
+                                "icon": "lightbulb-outline",
+                                "iconSize": "large",
+                                "badge": "MSX",
+                                "badgeColor": "msx-black-soft",
+                                "titleHeader": "{col:msx-white-soft}Serviço 2",
+                                "title": "Lum4",
+                                "titleFooter": "lum4.top",
+                                "action": "start",
+                                "data": {
+                                    "name": "Lum4",
+                                    "version": "1.0.0",
+                                    "parameter": "redirect:http://lum4.top/msx/start.json",
+                                    "welcome": "none"
+                                },
+                                "options": {
+                                    "headline": "Lum4",
+                                    "items": [{
+                                            "type": "control",
+                                            "layout": "0,0,8,1",
+                                            "icon": "lock",
+                                            "label": "Abrir via HTTPS",
+                                            "action": "start",
+                                            "data": {
+                                                "name": "Lum4",
+                                                "version": "1.0.0",
+                                                "parameter": "redirect:https://lum4.top/msx/start.json",
+                                                "welcome": "none"
+                                            }
+                                        }, {
+                                            "type": "control",
+                                            "layout": "0,1,8,1",
+                                            "icon": "refresh",
+                                            "label": "Recarregar launcher",
+                                            "action": "reload"
+                                        }]
+                                }
+                            }, {
+                                "id": "rxp",
+                                "type": "default",
+                                "layout": "0,3,6,2",
+                                "color": "#dc2626",
+                                "icon": "live-tv",
+                                "iconSize": "large",
+                                "badge": "MSX",
+                                "badgeColor": "msx-black-soft",
+                                "titleHeader": "{col:msx-white-soft}Serviço 3",
+                                "title": "RXP",
+                                "titleFooter": "rxp.mx",
+                                "action": "start",
+                                "data": {
+                                    "name": "RXP",
+                                    "version": "1.0.0",
+                                    "parameter": "redirect:http://rxp.mx/msx/start.json",
+                                    "welcome": "none"
+                                },
+                                "options": {
+                                    "headline": "RXP",
+                                    "items": [{
+                                            "type": "control",
+                                            "layout": "0,0,8,1",
+                                            "icon": "lock",
+                                            "label": "Abrir via HTTPS",
+                                            "action": "start",
+                                            "data": {
+                                                "name": "RXP",
+                                                "version": "1.0.0",
+                                                "parameter": "redirect:https://rxp.mx/msx/start.json",
+                                                "welcome": "none"
+                                            }
+                                        }, {
+                                            "type": "control",
+                                            "layout": "0,1,8,1",
+                                            "icon": "refresh",
+                                            "label": "Recarregar launcher",
+                                            "action": "reload"
+                                        }]
+                                }
+                            }, {
+                                "id": "zplay",
+                                "type": "default",
+                                "layout": "6,3,6,2",
+                                "color": "#059669",
+                                "icon": "play-circle-filled",
+                                "iconSize": "large",
+                                "badge": "MSX",
+                                "badgeColor": "msx-black-soft",
+                                "titleHeader": "{col:msx-white-soft}Serviço 4",
+                                "title": "ZPlay",
+                                "titleFooter": "zplay.top",
+                                "action": "start",
+                                "data": {
+                                    "name": "ZPlay",
+                                    "version": "1.0.0",
+                                    "parameter": "redirect:http://zplay.top/msx/start.json",
+                                    "welcome": "none"
+                                },
+                                "options": {
+                                    "headline": "ZPlay",
+                                    "items": [{
+                                            "type": "control",
+                                            "layout": "0,0,8,1",
+                                            "icon": "lock",
+                                            "label": "Abrir via HTTPS",
+                                            "action": "start",
+                                            "data": {
+                                                "name": "ZPlay",
+                                                "version": "1.0.0",
+                                                "parameter": "redirect:https://zplay.top/msx/start.json",
+                                                "welcome": "none"
+                                            }
+                                        }, {
+                                            "type": "control",
+                                            "layout": "0,1,8,1",
+                                            "icon": "refresh",
+                                            "label": "Recarregar launcher",
+                                            "action": "reload"
+                                        }]
+                                }
+                            }, {
+                                "type": "button",
+                                "layout": "0,5,3,1",
+                                "icon": "refresh",
+                                "label": "Recarregar",
+                                "action": "reload"
+                            }, {
+                                "type": "space",
+                                "layout": "3,5,9,1",
+                                "color": "transparent",
+                                "text": "{col:msx-white-soft}Para voltar ao launcher: Configurações → Páginas de boas-vindas.",
+                                "centration": "text"
+                            }]
+                    }]
+            }
+        }, {
+            "icon": "help-outline",
+            "label": "Ajuda",
+            "data": {
+                "type": "pages",
+                "headline": "Ajuda",
+                "pages": [{
+                        "items": [{
+                                "type": "default",
+                                "layout": "0,0,12,6",
+                                "color": "msx-glass",
+                                "headline": "Como usar o launcher",
+                                "text": [
+                                    "{ico:looks-one} Escolha um dos 4 serviços na tela Início e aperte OK.",
+                                    "{br}{ico:looks-two} Confirme a troca do parâmetro inicial quando o app pedir.",
+                                    "{br}{ico:looks-3} Se um serviço não abrir, aperte MENU no bloco e use “Abrir via HTTPS”.",
+                                    "{br}{ico:looks-4} Para voltar a este launcher: Configurações → Páginas de boas-vindas (ou refaça a configuração com o seu endereço).",
+                                    "{br}{br}{col:msx-white-soft}Os serviços são de terceiros; o launcher só aponta para eles."
+                                ],
+                                "action": "[]"
+                            }]
+                    }]
+            }
+        }]
+}
