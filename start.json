@@ -1,0 +1,10 @@
+{
+    "name": "Meu Launcher MSX",
+    "version": "1.0.0",
+    "parameter": "menu:{PREFIX}{SERVER}/msx/data/menu.json",
+    "welcome": "start",
+    "launcher": {
+        "icon": "apps",
+        "color": "#1e293b"
+    }
+}
