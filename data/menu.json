@@ -1,35 +1,41 @@
-{
-    "name": "Meu Launcher MSX",
-    "version": "1.0.0",
-    "headline": "{ico:apps} Meu Launcher",
+     {
+    "name": "BoxTv",
+    "version": "1.2.0",
+    "headline": "BoxTv",
+    "logo": "https://nandinhogsr17-cloud.github.io/msx/data/logo.png",
+    "logoSize": "large",
+    "background": "https://nandinhogsr17-cloud.github.io/msx/data/fundo.jpg",
     "style": "overlay-separator",
-    "menu": [{
+    "menu": [
+        {
             "icon": "home",
             "label": "Início",
             "data": {
                 "type": "pages",
-                "headline": "Escolha um serviço",
-                "pages": [{
-                        "items": [{
+                "headline": "BoxTv • Escolha um serviço",
+                "pages": [
+                    {
+                        "items": [
+                            {
                                 "type": "space",
                                 "layout": "0,0,12,1",
                                 "color": "msx-glass",
-                                "headline": "{col:msx-white}Bem-vindo!",
-                                "text": "Selecione um serviço e aperte OK. Aperte MENU em um bloco para mais opções.",
+                                "headline": "{ico:auto-awesome} Bem-vindo à BoxTv!",
+                                "text": "Sua diversão em um só lugar. Escolha um serviço e aperte OK.",
                                 "centration": "text"
-                            }, {
+                            },
+                            {
                                 "id": "appmax",
                                 "type": "default",
                                 "layout": "0,1,6,2",
                                 "focus": true,
-                                "color": "#7c3aed",
-                                "icon": "apps",
-                                "iconSize": "large",
-                                "badge": "MSX",
-                                "badgeColor": "msx-black-soft",
-                                "titleHeader": "{col:msx-white-soft}Serviço 1",
+                                "color": "#7b2ff7",
+                                "image": "https://nandinhogsr17-cloud.github.io/msx/data/appmax.jpg",
+                                "imageFiller": "cover",
                                 "title": "AppMax",
                                 "titleFooter": "appmax.top",
+                                "badge": "{ico:whatshot} ABRIR",
+                                "badgeColor": "#ff2bd6",
                                 "action": "start",
                                 "data": {
                                     "name": "AppMax",
@@ -39,7 +45,8 @@
                                 },
                                 "options": {
                                     "headline": "AppMax",
-                                    "items": [{
+                                    "items": [
+                                        {
                                             "type": "control",
                                             "layout": "0,0,8,1",
                                             "icon": "lock",
@@ -51,26 +58,29 @@
                                                 "parameter": "redirect:https://appmax.top/msx/start.json",
                                                 "welcome": "none"
                                             }
-                                        }, {
+                                        },
+                                        {
                                             "type": "control",
                                             "layout": "0,1,8,1",
                                             "icon": "refresh",
-                                            "label": "Recarregar launcher",
+                                            "label": "Recarregar BoxTv",
                                             "action": "reload"
-                                        }]
+                                        }
+                                    ]
                                 }
-                            }, {
+                            },
+                            {
                                 "id": "lum4",
                                 "type": "default",
                                 "layout": "6,1,6,2",
-                                "color": "#0284c7",
-                                "icon": "lightbulb-outline",
-                                "iconSize": "large",
-                                "badge": "MSX",
-                                "badgeColor": "msx-black-soft",
-                                "titleHeader": "{col:msx-white-soft}Serviço 2",
+                                "focus": false,
+                                "color": "#2f6bff",
+                                "image": "https://nandinhogsr17-cloud.github.io/msx/data/lum4.jpg",
+                                "imageFiller": "cover",
                                 "title": "Lum4",
                                 "titleFooter": "lum4.top",
+                                "badge": "{ico:whatshot} ABRIR",
+                                "badgeColor": "#ff2bd6",
                                 "action": "start",
                                 "data": {
                                     "name": "Lum4",
@@ -80,7 +90,8 @@
                                 },
                                 "options": {
                                     "headline": "Lum4",
-                                    "items": [{
+                                    "items": [
+                                        {
                                             "type": "control",
                                             "layout": "0,0,8,1",
                                             "icon": "lock",
@@ -92,26 +103,29 @@
                                                 "parameter": "redirect:https://lum4.top/msx/start.json",
                                                 "welcome": "none"
                                             }
-                                        }, {
+                                        },
+                                        {
                                             "type": "control",
                                             "layout": "0,1,8,1",
                                             "icon": "refresh",
-                                            "label": "Recarregar launcher",
+                                            "label": "Recarregar BoxTv",
                                             "action": "reload"
-                                        }]
+                                        }
+                                    ]
                                 }
-                            }, {
+                            },
+                            {
                                 "id": "rxp",
                                 "type": "default",
                                 "layout": "0,3,6,2",
-                                "color": "#dc2626",
-                                "icon": "live-tv",
-                                "iconSize": "large",
-                                "badge": "MSX",
-                                "badgeColor": "msx-black-soft",
-                                "titleHeader": "{col:msx-white-soft}Serviço 3",
+                                "focus": false,
+                                "color": "#ff3d5a",
+                                "image": "https://nandinhogsr17-cloud.github.io/msx/data/rxp.jpg",
+                                "imageFiller": "cover",
                                 "title": "RXP",
                                 "titleFooter": "rxp.mx",
+                                "badge": "{ico:whatshot} ABRIR",
+                                "badgeColor": "#ff9a1f",
                                 "action": "start",
                                 "data": {
                                     "name": "RXP",
@@ -121,7 +135,8 @@
                                 },
                                 "options": {
                                     "headline": "RXP",
-                                    "items": [{
+                                    "items": [
+                                        {
                                             "type": "control",
                                             "layout": "0,0,8,1",
                                             "icon": "lock",
@@ -133,26 +148,29 @@
                                                 "parameter": "redirect:https://rxp.mx/msx/start.json",
                                                 "welcome": "none"
                                             }
-                                        }, {
+                                        },
+                                        {
                                             "type": "control",
                                             "layout": "0,1,8,1",
                                             "icon": "refresh",
-                                            "label": "Recarregar launcher",
+                                            "label": "Recarregar BoxTv",
                                             "action": "reload"
-                                        }]
+                                        }
+                                    ]
                                 }
-                            }, {
+                            },
+                            {
                                 "id": "zplay",
                                 "type": "default",
                                 "layout": "6,3,6,2",
-                                "color": "#059669",
-                                "icon": "play-circle-filled",
-                                "iconSize": "large",
-                                "badge": "MSX",
-                                "badgeColor": "msx-black-soft",
-                                "titleHeader": "{col:msx-white-soft}Serviço 4",
+                                "focus": false,
+                                "color": "#00b3a4",
+                                "image": "https://nandinhogsr17-cloud.github.io/msx/data/zplay.jpg",
+                                "imageFiller": "cover",
                                 "title": "ZPlay",
                                 "titleFooter": "zplay.top",
+                                "badge": "{ico:whatshot} ABRIR",
+                                "badgeColor": "#ff2bd6",
                                 "action": "start",
                                 "data": {
                                     "name": "ZPlay",
@@ -162,7 +180,8 @@
                                 },
                                 "options": {
                                     "headline": "ZPlay",
-                                    "items": [{
+                                    "items": [
+                                        {
                                             "type": "control",
                                             "layout": "0,0,8,1",
                                             "icon": "lock",
@@ -174,10 +193,66 @@
                                                 "parameter": "redirect:https://zplay.top/msx/start.json",
                                                 "welcome": "none"
                                             }
-                                        }, {
+                                        },
+                                        {
                                             "type": "control",
                                             "layout": "0,1,8,1",
                                             "icon": "refresh",
+                                            "label": "Recarregar BoxTv",
+                                            "action": "reload"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "type": "button",
+                                "layout": "0,5,3,1",
+                                "icon": "refresh",
+                                "label": "Recarregar",
+                                "action": "reload"
+                            },
+                            {
+                                "type": "space",
+                                "layout": "3,5,9,1",
+                                "color": "transparent",
+                                "text": "{ico:help-outline} Para voltar à BoxTv: Configurações → Páginas de boas-vindas.",
+                                "centration": "text"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "icon": "help-outline",
+            "label": "Ajuda",
+            "data": {
+                "type": "pages",
+                "headline": "BoxTv • Ajuda",
+                "pages": [
+                    {
+                        "items": [
+                            {
+                                "type": "default",
+                                "layout": "0,0,12,6",
+                                "color": "msx-glass",
+                                "headline": "{ico:help-outline} Como usar a BoxTv",
+                                "text": [
+                                    "{ico:looks-one} Escolha um serviço na tela Início e aperte OK.",
+                                    "{br}{ico:looks-two} Confirme a troca quando o app pedir.",
+                                    "{br}{ico:looks-3} Se um serviço não abrir, aperte MENU no bloco e escolha Abrir via HTTPS.",
+                                    "{br}{ico:looks-4} Para voltar à BoxTv: Configurações → Páginas de boas-vindas.",
+                                    "{br}{br}Os serviços são de terceiros; a BoxTv apenas aponta para eles."
+                                ],
+                                "action": "[]"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}          "icon": "refresh",
                                             "label": "Recarregar launcher",
                                             "action": "reload"
                                         }]
